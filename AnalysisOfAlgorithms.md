@@ -105,7 +105,7 @@ Before diving into asymptotic analysis, we need some basic building blocks.
 
 ## Asymptotic Analysis: Focusing on Growth Rate
 
-Asymptotic analysis describes the limiting behavior of the execution time function $T(n)$ (or space function $S(n)$) as $n$ tends towards infinity.
+Asymptotic analysis describes the limiting behavior of the execution time function $T(n)$ (or space function $S(n)$ ) as $n$ tends towards infinity.
 
 *   ### What is Asymptotic Analysis?
 
@@ -182,8 +182,8 @@ Asymptotic analysis describes the limiting behavior of the execution time functi
     *   **$O(n^k)$ - Polynomial:**
         *   $O(n^2)$ - Quadratic: Often seen in algorithms with nested loops (e.g., Bubble Sort, Insertion Sort).
         *   $O(n^3)$ - Cubic, etc.
-        *   Polynomial time algorithms ($O(n^k)$ for any constant $k$) are generally considered "tractable" or "efficient enough" for many problems.
-    *   **$O(k^n)$ - Exponential:** The time/space grows extremely rapidly with $n$. Typically arise in algorithms that try every possible combination or permutation (e.g., brute-force solutions to problems like the Traveling Salesperson Problem). Generally considered "intractable" for even moderately large $n$. (e.g., $O(2^n)$, $O(3^n)$).
+        *   Polynomial time algorithms ( $O(n^k)$ for any constant $k$) are generally considered "tractable" or "efficient enough" for many problems.
+    *   **$O(k^n)$ - Exponential:** The time/space grows extremely rapidly with $n$. Typically arise in algorithms that try every possible combination or permutation (e.g., brute-force solutions to problems like the Traveling Salesperson Problem). Generally considered "intractable" for even moderately large $n$. (e.g., $O(2^n)$, $O(3^n)$ ).
     *   **$O(n!)$ - Factorial:** Grows even faster than exponential. Also intractable.
 
     For large $n$, an algorithm with a lower growth rate will always outperform an algorithm with a higher growth rate, regardless of constant factors.
@@ -220,7 +220,7 @@ Here's a typical approach to analyzing the time complexity (and similarly, space
     *   For sequential blocks, sum their costs.
     *   For conditionals (if/else), consider the worst-case path unless analyzing best/average case.
     *   For recursion, set up a recurrence relation.
-4.  **Formulate the Cost Function:** Write down a function $T(n)$ (or $S(n)$) that expresses the total number of elemental operations (or memory units) as a function of $n$. Consider best-case, worst-case, and average-case scenarios if their performance differs.
+4.  **Formulate the Cost Function:** Write down a function $T(n)$ ( or $S(n)$ ) that expresses the total number of elemental operations (or memory units) as a function of $n$. Consider best-case, worst-case, and average-case scenarios if their performance differs.
 5.  **Determine Asymptotic Notation:** Find the simplest $g(n)$ such that $T(n) = O(g(n))$, $T(n) = \Omega(g(n))$, or $T(n) = \Theta(g(n))$. For time complexity, we often focus on the worst-case $T_{worst}(n)$ and express it using Big-O notation, as this provides an upper bound on performance.
 
 ## Conclusion
