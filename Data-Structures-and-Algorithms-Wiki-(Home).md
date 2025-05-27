@@ -1,7 +1,7 @@
 # Table of contents
 
-1. Abstract Data Types
-2. Basic data structures
+1. [Abstract Data Types](AbstractDataTypes)
+2. [Basic data structures](Basic data structures)
 3. Analysis of algorithms
 4. Union-Find data structure
 5. Sorting algorithms
