@@ -8,7 +8,7 @@
 6. Priority Queues and Heaps
     1. Binary heap
     2. [Binomial Heap](https://github.com/upbeduco/EstrAlg-Python/wiki/Binomial-Heap)
-    3. Fibonacci heap
+    3. [Fibonacci Heap](https://github.com/upbeduco/EstrAlg-Python/wiki/Fibonacci-Heap)
 7. Basic search algorithms
 8. Binary search trees
 9. Hash tables
