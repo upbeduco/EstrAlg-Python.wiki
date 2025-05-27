@@ -6,9 +6,9 @@
 4. Union-Find data structure
 5. Sorting algorithms
 6. Priority Queues and Heaps
-6.1. Binary heap
-6.2. Binomial heap
-6.3. Fibonacci heap
+    1. Binary heap
+    2. [Binomial Heap](https://github.com/upbeduco/EstrAlg-Python/wiki/Binomial-Heap)
+    3. Fibonacci heap
 7. Basic search algorithms
 8. Binary search trees
 9. Hash tables
