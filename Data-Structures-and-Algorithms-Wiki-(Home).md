@@ -4,7 +4,7 @@
 2. [Basic data structures](BasicDataStructures)
 3. [Analysis of algorithms](AnalysisOfAlgorithms)
 4. [Union-Find data structure](UnionFind)
-5. Sorting algorithms
+5. [Sorting algorithms](SortingAlgorithms)
 6. Priority Queues and Heaps
     1. [Binary Heap](Binary-Heap)
     2. [Binomial Heap](Binomial-Heap)
