@@ -9,8 +9,8 @@
     1. [Binary Heap](Binary-Heap)
     2. [Binomial Heap](Binomial-Heap)
     3. [Fibonacci Heap](Fibonacci-Heap)
-7. Basic search algorithms
-8. Binary search trees
+7. [Basic search algorithms](BasicSearchAlgorithms)
+8. [Binary search trees](BinarySearchTrees)
 9. Hash tables
 10. Graphs
 

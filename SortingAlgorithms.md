@@ -110,10 +110,10 @@ Quicksort is another prominent divide-and-conquer algorithm. It works by selecti
 
 *   **Time Complexity:**
     *   *Best Case:* $O(n log n)$ - Achieved when the partition routine consistently splits the list into two roughly equal halves.
-    *   *Average Case:* $O(n log n)$ - Even with non-ideal pivot choices, the average performance remains O(n log n).
+    *   *Average Case:* $O(n log n)$ - Even with non-ideal pivot choices, the average performance remains $O(n log n)$.
     *   *Worst Case:* $O(n^2)$ - Occurs when the pivot selection consistently results in highly unbalanced partitions (e.g., always picking the smallest or largest element in the sublist). This can happen with specific pivot strategies on already sorted or reverse-sorted data.
 *   **Space Complexity (Auxiliary):** $O(log n)$ (Average Case) - Primarily due to the recursion stack depth. The depth is logarithmic on average because the partitions are relatively balanced.
-*   **Space Complexity (Auxiliary):** $O(n)$ (Worst Case) - If partitions are extremely unbalanced, the recursion depth can become linear, leading to O(n) space usage for the stack.
+*   **Space Complexity (Auxiliary):** $O(n)$ (Worst Case) - If partitions are extremely unbalanced, the recursion depth can become linear, leading to $O(n)$ space usage for the stack.
 *   **Stability:** Not stable - The partitioning process involves swaps over potentially large distances, which can change the relative order of equal elements.
 *   **In-place:** Yes - The partitioning process is typically done in-place by swapping elements within the original array. While recursion uses stack space, the primary sorting operation is in-place.
 
